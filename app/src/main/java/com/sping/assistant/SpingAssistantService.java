@@ -63,13 +63,13 @@ public class SpingAssistantService extends AccessibilityService {
         isRunning = false;
     }
 
-    @Override
+   @Override
     protected void onServiceConnected() {
         super.onServiceConnected();
         AccessibilityServiceInfo info = new AccessibilityServiceInfo();
         info.eventTypes = AccessibilityEvent.TYPES_ALL_MASK;
         info.feedbackType = AccessibilityServiceInfo.FEEDBACK_GENERIC;
-        info.flags = AccessibilityServiceInfo.DEFAULT | AccessibilityServiceInfo.FLAG_RETRIEVE_WINDOW_CONTENT;
+        info.flags = AccessibilityServiceInfo.DEFAULT;
         info.notificationTimeout = 30;
         setServiceInfo(info);
         Toast.makeText(this, "Sping Assistant đã sẵn sàng!", Toast.LENGTH_SHORT).show();
